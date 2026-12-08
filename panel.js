@@ -12,7 +12,7 @@ async function cargarPanel() {
     const { data, error } = await supabase.auth.getUser();
 
     if (error || !data.user) {
-        window.location.href = "./login.html";
+        window.location.href = "./Login.html";
         return;
     }
 
@@ -62,7 +62,7 @@ cerrarSesion.addEventListener("click", async () => {
         return;
     }
 
-    window.location.href = "./login.html";
+    window.location.href = "./Login.html";
 });
 
 cargarPanel();
