@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi panel</title>
+    <link rel="stylesheet" href="./NETFILIX.CSS">
+</head>
+
+<body>
+
+    <main class="contenedor">
+
+        <h1>Mi panel</h1>
+
+        <p>¡Bienvenido a tu cuenta!</p>
+
+        <section>
+            <h2>Información del usuario</h2>
+            <p>Correo electrónico: <span id="correo">Cargando...</span></p>
+            <p>Nombre de usuario: <span id="usuario">Cargando...</span></p>
+        </section>
+
+        <section>
+            <h2>Actividad reciente</h2>
+            <ul id="actividades">
+                <li>Cargando actividad...</li>
+            </ul>
+        </section>
+
+        <button id="cerrar-sesion">Cerrar sesión</button>
+
+        <p id="mensaje"></p>
+
+    </main>
+
+    <script type="module" src="./panel.js"></script>
+
+</body>
+</html>
