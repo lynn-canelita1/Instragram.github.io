@@ -1,4 +1,3 @@
-
 import { supabase } from "./supabase.js";
 
 const formulario = document.getElementById("login-form");
@@ -24,5 +23,5 @@ formulario.addEventListener("submit", async (event) => {
 
     mensaje.textContent = "¡Bienvenido! Acceso correcto.";
 
-    window.location.href = "./panel.html";
+    window.location.href = "./Panel.html";
 });
