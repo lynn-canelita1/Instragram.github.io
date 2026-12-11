@@ -9,12 +9,12 @@ body {
 justify-content: center; 
 align-items: center; 
 height: 100vh;
-background-color: #ffffff;
+background-color: ##8400ff;
 }
 
 h1{
 font-size: 90px;
-background: linear-gradient(to right,purple, pink, red,orange, orange);
+background: linear-gradient(to right,#8400ff, #ff12a4, red,orange, orange);
 background-clip:text;
 -webkit-background-clip: text;
 color: transparent;
@@ -22,7 +22,7 @@ color: transparent;
 
 header {
     padding: 50px 20px;
-    background: Purple;
+    background: #8400ff;
     color: white;
 }
 
@@ -38,14 +38,14 @@ nav a {
     display: inline-block;
     margin: 10px;
     padding: 12px 22px;
-    background: #ffffff;
+    background: #8400ff;
     color: white;
     text-decoration: none;
     border-radius: 8px;
 }
 
 nav a:hover {
-    background: #ffffff;
+    background: #8400ff;
 }
 
 footer {
