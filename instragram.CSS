@@ -14,8 +14,8 @@ background-color: #232323;
 
 h1{
 font-size: 90px;
-
-background: linear-gradient(to right, blue, red, green);yellow,orange,background-clip:text;
+background: linear-gradient(to right, blue, red, green, yellow,orange);
+background-clip:text;
 -webkit-background-clip: text;
 color: transparent;
 }
