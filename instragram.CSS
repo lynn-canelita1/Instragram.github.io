@@ -6,10 +6,11 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background: #f2f0f8;
-    color: #292638;
-    text-align: center;
+    display: Flex; 
+justify-content: center; 
+align-items: center; 
+height: 100vh;
+background-color: #232323;
 }
 
 header {
