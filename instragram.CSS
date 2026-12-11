@@ -13,6 +13,14 @@ height: 100vh;
 background-color: #232323;
 }
 
+h1{
+font-size: 90px;
+
+background: linear-gradient(to right, blue, red, green);yellow,orange,background-clip:text;
+-webkit-background-clip: text;
+color: transparent;
+}
+
 header {
     padding: 50px 20px;
     background: #ff0000;
